@@ -1,0 +1,88 @@
+import 'package:desktopside/src/models/pax_reminder_model.dart';
+import 'package:get/get.dart';
+
+
+class PaxRemindersController extends GetxController {
+  final List<PaxReminderModel> reminders = [
+    PaxReminderModel(
+      sn: '1',
+      paxName: 'Maya Tamang',
+      flightTime: '21:45',
+      route: 'KTM-DOH',
+      paymentStatus: 'Paid',
+      channel: 'SMS',
+      action: 'Resend',
+      countdown: 'in 6 hrs',
+    ),
+    PaxReminderModel(
+      sn: '2',
+      paxName: 'Merin Raj',
+      flightTime: '03:20',
+      route: 'KTM-RUH',
+      paymentStatus: 'Bill to PSA',
+      channel: 'SMS',
+      action: 'Send Now',
+      countdown: 'in 72 hrs',
+    ),
+    PaxReminderModel(
+      sn: '3',
+      paxName: 'Ram Yadav',
+      flightTime: '09:00',
+      route: 'KTM-KWI',
+      paymentStatus: 'Bill to PSA',
+      channel: 'EMAIL',
+      action: 'Send Now',
+      countdown: 'in 48 hrs',
+    ),
+    PaxReminderModel(
+      sn: '4',
+      paxName: 'Roshan Yakpal',
+      flightTime: '06:55',
+      route: 'KTM-NRT',
+      paymentStatus: 'Due',
+      channel: 'SMS',
+      action: 'Edit Contact',
+      countdown: 'in 32 hrs',
+    ),
+    PaxReminderModel(
+      sn: '5',
+      paxName: 'Kusal Bhurtel',
+      flightTime: '07:00',
+      route: 'KTM-DOH',
+      paymentStatus: 'Paid',
+      channel: 'EMAIL',
+      action: 'Resend',
+      countdown: 'in 20 hrs',
+    ),
+    PaxReminderModel(
+      sn: '6',
+      paxName: 'Shiva khanal',
+      flightTime: '08:00',
+      route: 'KTM-KIX',
+      paymentStatus: 'Bill to PSA',
+      channel: 'EMAIL',
+      action: 'Send Now',
+      countdown: 'in 72 hrs',
+    ),
+    PaxReminderModel(
+      sn: '7',
+      paxName: 'Rita Khanal',
+      flightTime: '14:55',
+      route: 'KTM-RUH',
+      paymentStatus: 'Due',
+      channel: 'EMAIL',
+      action: 'Edit Contact',
+      countdown: 'in 72 hrs',
+    ),
+    PaxReminderModel(
+      sn: '8',
+      paxName: 'Ram Pokharel',
+      flightTime: '09:55',
+      route: 'KTM-ICN',
+      paymentStatus: 'Due',
+      channel: 'SMS',
+      action: 'Edit Contact',
+      countdown: 'in 72 hrs',
+    ),
+  ];
+}

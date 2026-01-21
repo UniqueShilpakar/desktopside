@@ -1,0 +1,7 @@
+darkblue - 0xFF113C7C
+linear blue - 0xFF8CADC4
+Color(0xFF06295D)
+orange - F7A032
+bg color - 0xFFFEF6EB -yelloish
+even row - 0xFFE7ECF2
+colors: [Color(0xFF2C6AB8), Color(0xFF113C7C)],
